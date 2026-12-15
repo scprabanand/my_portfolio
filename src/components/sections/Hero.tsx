@@ -116,10 +116,9 @@ const Hero = () => {
           className="relative w-full md:w-2/5 flex items-center justify-center"
         >
           <div className="relative w-48 h-48 md:w-72 md:h-72 rounded-full overflow-hidden bg-slate-100 border-4 border-white shadow-xl ring-2 ring-accent/20">
-            {/* Passport-style crop: inner div is taller than circle, overflow clips to face */}
-            <div className="absolute inset-0 w-full" style={{ height: '280%', top: '0%' }}>
+            <div className="absolute inset-0 w-full">
               <Image
-                src="/my_portfolio/images/IMG_20260410_111837.jpg.jpeg"
+                src="/my_portfolio/images/1796897559961.png"
                 alt="Dr. Prabanand S C"
                 fill
                 priority
