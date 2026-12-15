@@ -83,7 +83,7 @@ export const profileData: ProfileData = {
   location: "Dindigul, Tamil Nadu, India",
   socialLinks: {
     linkedin: "https://in.linkedin.com/in/prabanandsc",
-    github: "https://github.com/prabanand-sc",
+    github: "https://github.com/scprabanand",
     scholar: "https://scholar.google.com/citations?user=7Z5Py2AAAAAJ&hl=en",
   },
   about: "Associate Professor with a passion for Artificial Intelligence, Blockchain, and Social Impact projects. Extensive experience in mentoring students for national-level hackathons (SIH) and leading AI-based consultancy projects for government and industrial sectors.",
