@@ -13,6 +13,7 @@ type FilterType = 'All' | 'Journal' | 'Book Chapter';
 const getPublisherBadge = (journal: string) => {
   const source = journal.toLowerCase();
   if (source.includes('nature')) return { name: 'Nature', color: 'bg-green-100 text-green-800 border-green-200' };
+  if (source.includes('elsevier')) return { name: 'Elsevier', color: 'bg-orange-100 text-orange-800 border-orange-200' };
   if (source.includes('hindawi')) return { name: 'Hindawi', color: 'bg-emerald-100 text-emerald-800 border-emerald-200' };
   if (source.includes('ieee')) return { name: 'IEEE', color: 'bg-blue-100 text-blue-800 border-blue-200' };
   if (source.includes('springer')) return { name: 'Springer', color: 'bg-orange-100 text-orange-800 border-orange-200' };
@@ -164,12 +165,12 @@ export const Publications = () => {
                         rel="noopener noreferrer"
                         className="group-hover:text-accent transition-colors duration-300"
                       >
-                        <h3 className="font-heading text-xl font-bold text-navy leading-snug line-clamp-3">
+                        <h3 className="font-heading text-xl font-bold text-navy leading-snug">
                           {pub.title}
                         </h3>
                       </a>
                     ) : (
-                      <h3 className="font-heading text-xl font-bold text-navy leading-snug line-clamp-3 group-hover:text-accent transition-colors duration-300">
+                      <h3 className="font-heading text-xl font-bold text-navy leading-snug group-hover:text-accent transition-colors duration-300">
                         {pub.title}
                       </h3>
                     )}

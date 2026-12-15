@@ -132,6 +132,13 @@ export const profileData: ProfileData = {
   ],
   publications: [
     {
+      title: "A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing",
+      journal: "Computers in Biology and Medicine (Elsevier)",
+      year: "2026",
+      doi: "10.1016/j.compbiomed.2026.112142",
+      type: "Journal"
+    },
+    {
       title: "Advanced Financial Security System Using Smart Contract in Private Ethereum Consortium Blockchain With Hybrid Optimization Strategy",
       journal: "Scientific Reports (Nature)",
       year: "2025",
